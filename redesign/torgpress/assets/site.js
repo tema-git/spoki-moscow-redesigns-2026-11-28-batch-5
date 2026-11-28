@@ -133,6 +133,7 @@
       requestForm.reset();carriedFile=null;fileLabel(attachment,'Приложить фото');entry.hidden=true;done.hidden=false;
       done.focus({preventScroll:true});$('#request').scrollIntoView({block:'start'});
     });
+    requestForm.querySelector('[data-enable-submit]').disabled=false;
     $('#again').addEventListener('click',()=>{clearRequest();requestForm.elements.person.focus();});
   }
   const picker=$('[data-picker]');
@@ -217,5 +218,6 @@
     $('span',upload.closest('.upload')).textContent=carriedFile?carriedFile.name:'Приложить фото';
     $('#request').scrollIntoView({block:'start'});requestForm.elements.person.focus({preventScroll:true});
   });
+  for (const submit of picker.querySelectorAll('[data-enable-submit]')) submit.disabled=false;
   changeMode(mode);
 })();
