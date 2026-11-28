@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="120.879mm" height="81.9602mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 14265 9672"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#E31E24}
+    .fil0 {fill:#B2B2B2}
+   ]]>
+  </style>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_840829184">
+   <path class="fil0" d="M8966 9616l0 -5854c3,-1420 -1476,-3762 -4663,-3762l-4303 1 0 3556 3352 0c580,0 1806,362 1813,1767l0 4292 3801 0z"/>
+   <path class="fil1" d="M3942 9616c5,-1951 -5,-3903 0,-5854 -3,-1420 1476,-3762 4663,-3762l4295 1 0 3556 -3344 0c-580,0 -1806,362 -1813,1767l2 4292 -3803 0z"/>
+   <path class="fil1" d="M11857 4857c1330,0 2408,1078 2408,2407 0,1330 -1078,2408 -2408,2408 -1329,0 -2407,-1078 -2407,-2408 0,-1329 1078,-2407 2407,-2407zm0 1988c231,0 419,188 419,419 0,232 -188,420 -419,420 -232,0 -419,-188 -419,-420 0,-231 187,-419 419,-419z"/>
+  </g>
+ </g>
+</svg>
